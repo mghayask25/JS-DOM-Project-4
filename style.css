@@ -16,7 +16,7 @@ html , body{
     position: relative;
 }
 .elem{
-    height: 140px;
+    height: 25%;
     width: 100%;
     border-bottom: 2px solid #fff;
     display: flex;
@@ -26,12 +26,18 @@ html , body{
 }
 .elem h1{
     font-size: 5vw;
+    position: relative;
+    z-index: 9;
+    mix-blend-mode: difference;
 }
 .elem img{
-    height: 135px;
-    width: 135px;
+    height: 150px;
+    width: 150px;
     object-fit: cover;
     object-position: center;
     border-radius: 50%;
     position: absolute;
+    /* transform: translate(-50% , -50%); */
+    opacity: 0;
+    transition: all linear 0.3s;
 }
